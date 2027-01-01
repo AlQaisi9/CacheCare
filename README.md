@@ -1,27 +1,21 @@
 # Cache Care
 
-Find out which apps are using the most space for temporary files. Choose the apps you want to clean, review the estimated space you could recover, and confirm before anything is cleared.
+Cache Care lets you clear the cache for several apps at once without opening each app’s settings. It shows how much space each cache takes up, with the largest ones listed first.
 
-**Requires a rooted phone running Android 12 or newer with Android’s cache-only cleanup command.**
+[Download CacheCare.apk](https://github.com/AlQaisi9/CacheCare/releases/latest/download/CacheCare.apk)
 
-**Coming from Cache Cleaner?** Cache Care installs separately under `com.alqaisi9.cachecare`. Grant root access to Cache Care and add its widget again if you use one. You can remove the older app once you have checked the new one.
+You’ll need a rooted phone running Android 12 or later. Your Android build must support clearing cache separately from app data.
 
-## Getting started
+## How to use it
 
-1. Download **CacheCare.apk** from [Releases](https://github.com/AlQaisi9/CacheCare/releases/latest) and install it.
-2. Open Cache Care. Grant it superuser access in your root manager and return to the app. The warning disappears when access is available.
-3. Tap **Scan apps**. The chart shows the largest caches and how much they contribute to the total.
-4. Search by name or sort by size. Select the apps you want, then tap **Clear** and review your selection.
+Install the APK, grant Cache Care root access, then tap **Scan apps**. Pick the apps you want to clean and tap **Clear**. You’ll see the estimated total before you confirm.
 
-## What to expect
+You can search by app name or sort the list by size. If you search for another app, your earlier picks stay selected. System apps are hidden unless you turn on **Include system apps**.
 
-- System apps are excluded by default. Turn on **Include system apps** to see them.
-- Selections stay checked across searches. Review the count before confirming.
-- The home screen widget opens the app so you can review your choices.
-- Android clears temporary files. Some apps may load more slowly or download files again. Cache sizes are estimates and can change as you use your phone.
+The home screen widget opens Cache Care. Tapping it won’t clear anything.
 
-## Privacy
+## What gets cleared?
 
-Scanning and cleanup run on your phone. Cache Care uses root to measure cache folders and request cache-only cleanup. It remembers your preferences and the previous scan total for each mode. It has no ads, analytics or internet permission. The GitHub link opens in an external app.
+Android removes temporary files and keeps your app data and settings. Some apps will download files again the next time you open them, so the space you get back can vary.
 
-Created by [Mahmood AlQaisi](https://github.com/AlQaisi9).
+Cache Care works offline. It remembers your preferences and the previous scan total on your phone. It has no ads, analytics or internet permission.
